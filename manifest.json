@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3,
+    "name": "Article Text Extractor",
+    "version": "1.0.0",
+    "action": {
+        "default_popup": "src/popup/index.html"
+    },
+    "permissions": [
+        "activeTab"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "src/content/index.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}

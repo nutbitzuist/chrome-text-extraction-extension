@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article Extractor</title>
+  <style>
+    body {
+      width: 400px;
+      padding: 1rem;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    textarea {
+      width: 100%;
+      height: 300px;
+      margin-top: 10px;
+      resize: vertical;
+    }
+    button {
+      width: 100%;
+      padding: 8px;
+      background: #007bff;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+      margin-top: 5px;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    #status {
+        margin-top: 5px;
+        font-size: 0.9em;
+        color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h3>Article Extractor</h3>
+  <div id="content">
+      <button id="extractBtn">Extract Text</button>
+      <div id="status"></div>
+      <textarea id="output" readonly placeholder="Extracted text will appear here..."></textarea>
+      <button id="copyBtn" style="display:none; background: #28a745;">Copy to Clipboard</button>
+  </div>
+  <script type="module" src="./popup.js"></script>
+</body>
+</html>
